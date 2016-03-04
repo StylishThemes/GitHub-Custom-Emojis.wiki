@@ -1,6 +1,6 @@
 [[Home]] | [[Install]] | [[Emojis]] | Add Emojis | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
 
-Sections: [Research](#research) | [Contributing](#contributing) | [Adding A Custom Emoji](#add-a-custom-emoji) | [Adding A Collection](#adding-a-collection)
+Sections: [Research](#research) | [Contributing](#contributing) | [Adding A Custom Emoji](#adding-a-custom-emoji) | [Adding A Collection](#adding-a-collection)
 
 # Research
 
