@@ -90,7 +90,7 @@ A collection should always have the first entry that describes the collection fo
   "url": "https://cloud.githubusercontent.com/assets/...1234.gif",
   "labels": "first emoji name label1 label2",
   "name": "first_emoji_name"
-}
+}]
 ```
 
 ## First Entry
