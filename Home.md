@@ -46,7 +46,7 @@ Open the settings panel by either:
 
 * Using the keyboard shortcut: press the <kbd>g</kbd> then <kbd>=</kbd> (equals) keys within one second of each other.
 
-![emoji-settings](https://cloud.githubusercontent.com/assets/136959/13446838/5d55b274-dfdc-11e5-8a30-087e2a7f3414.png)
+![emoji-settings](https://cloud.githubusercontent.com/assets/136959/13548428/ca089004-e2b5-11e5-8718-61343908bf15.png)
 
 ## Insert as Image
 
@@ -55,7 +55,7 @@ Open the settings panel by either:
 After selecting an emoji, it will be inserted into the textarea as an image HTML.
 
 ```html
-<img alt="ghe-emoji" title=":_tuzki_calm_down:" src="...githubcloud...gif">
+<img alt="ghe-emoji" title=":_emoji_name:" src="...githubcloud...gif">
 ```
 
 This happens when you select an emoji from the autocomplete dropdown or the emoji collections drop down.
@@ -80,13 +80,14 @@ Note:
 
 ## Case Sensitive
 
-* Setting this checkbox will make emoji names case sensitive, so you can have different levels of `lol` if you want.
+* Setting this checkbox will make emoji names case sensitive, so you can have different levels of `lol` if you want (e.g. little `lol`, medium `Lol`, or big `LOL`).
+* Currently, all default emojis use lower case.
 
 ## Emoji Height
 
 * The slider sets both the minimum and maximum emoji height.
 * These settings are applied to the emojis on the page as well as the emojis in the autocomplete and collections dropdowns.
-* By default, the minimum height is set to `30px` and the maximum height is set to `40px`.
+* By default, the minimum height is set to `20px` and the maximum height is set to `40px`.
 * Only height limitations are set as some emojis are very wide (e.g. `:_onion_head_merrychristmas:`)
 
 ## Emoji Zoom
@@ -129,6 +130,10 @@ Close the settings panel by clicking outside of the panel, or pressing the <kbd>
 # Future Plans
 
 * If this userscript becomes popular enough, I may consider turning it into a browser extension.
+
+* To do:
+  * Emoji replacing selected text. The current caret extension only adds to the end of the selection.
+  * Find a more reliable method to replace emojis on the page without compromising speed.
 
 * Ideas:
   * Add emoji to "misc" collection from textarea after drag and drop; then save to gist?
