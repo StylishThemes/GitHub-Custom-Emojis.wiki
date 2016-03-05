@@ -10,7 +10,7 @@ You can insert the emojis into the page using two methods:
 
 * Start typing `:_` in the textarea
 
-  ![start typing](https://cloud.githubusercontent.com/assets/136959/13445990/724607da-dfd5-11e5-8e62-bb3d21021c56.gif)
+  ![start typing](https://cloud.githubusercontent.com/assets/136959/13545878/262057ba-e260-11e5-864c-377d63f2065a.gif)
 
   When you first enter the colon (`:`), the GitHub emoji popup opens; but after entering an underscore (`_`), the GitHub Custom Emoji autocomplete opens.
 
