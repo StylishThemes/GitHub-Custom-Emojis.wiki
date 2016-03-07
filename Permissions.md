@@ -23,12 +23,12 @@
 > [Terms of Use by stuck-in-suburbia, May 1, 2009, 10:08:53 AM](http://stuck-in-suburbia.deviantart.com/journal/Terms-of-Use-232428778)
   My work is copyrighted. Certain works of mine may be used, but there are conditions.
 
-> Emotes - These can be used in websites, forums and the like provided that:
-  a) The emote in question is licensed under a Creative Commons license. (check the deviation page, on the right hand side, at the bottom)
-  b) They stay intact. They are not edited in any way, shape or form.
-  c) Credit is given to me through either a link to my profile here on dA, or a direct link to the deviation itself.
-  d) They are not used commercially, and no profit is made from their use.
-  e) You let me know what you are using, where it is being used, and for which purpose (if it is being used off-site).
+> Emotes - These can be used in websites, forums and the like provided that:<br>
+>  (a) The emote in question is licensed under a Creative Commons license. (check the deviation page, on the right hand side, at the bottom)<br>
+>  (b) They stay intact. They are not edited in any way, shape or form.<br>
+>  (c) Credit is given to me through either a link to my profile here on dA, or a direct link to the deviation itself.<br>
+>  (d) They are not used commercially, and no profit is made from their use.<br>
+>  (e) You let me know what you are using, where it is being used, and for which purpose (if it is being used off-site).<br>
 
 * Contacted 3/3/2016.
 * Approved 3/6/2016 via DeviantArt messaging!
