@@ -19,8 +19,6 @@
 > [Yes, you may use them! by phaethorn, Jan 14, 2008, 10:00:24 AM](http://phaethorn.deviantart.com/journal/Yes-you-may-use-them-238323279)
   **So in short**: Yeeess! Please use as many emoticons as you want for your websites, forums, blogs, wallpapers, tattoo's or what ever use you can find for them! If you want you can leave a comment in this journal, linking me to the place you're using them ... if you wish
 
-# Persmission not yet obtained
-
 ## [stuck-in-suburbia](http://stuck-in-suburbia.deviantart.com/)
 > [Terms of Use by stuck-in-suburbia, May 1, 2009, 10:08:53 AM](http://stuck-in-suburbia.deviantart.com/journal/Terms-of-Use-232428778)
   My work is copyrighted. Certain works of mine may be used, but there are conditions.
@@ -33,7 +31,9 @@
   e) You let me know what you are using, where it is being used, and for which purpose (if it is being used off-site).
 
 * Contacted 3/3/2016.
-* Awaiting response.
+* Approved 3/6/2016 via DeviantArt messaging!
+
+# Persmission not yet obtained
 
 ## [sereneworx](http://sereneworx.deviantart.com/)
 * Sent message 2/2/2016.

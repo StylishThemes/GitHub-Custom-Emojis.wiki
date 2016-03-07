@@ -1,5 +1,9 @@
 [[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.1.4 (3/6/2016)
+
+* Add [stuck-in-suburbia](http://stuck-in-suburbia.deviantart.com/)'s emoticons!
+
 ## Version 0.1.3 (3/5/2016)
 
 * Use promises to update page after JSON loads.
