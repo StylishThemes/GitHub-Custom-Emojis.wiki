@@ -1,5 +1,12 @@
 [[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.1.5 (3/7/2016)
+
+* Update regex with case-sensitive setting.
+* Minor search optimization.
+* Fix JSON loading 1x/day, again!
+* Save collections after loading, otherwise restore won't stick.
+
 ## Version 0.1.4 (3/6/2016)
 
 * Add [stuck-in-suburbia](http://stuck-in-suburbia.deviantart.com/)'s emoticons!
