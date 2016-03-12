@@ -1,5 +1,13 @@
 [[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.1.8 (3/12/2016)
+
+* Search entire document after mutation. Searching from a specified node is not working as expected.
+
+## Version 0.1.7 (3/12/2016)
+
+* Fix :_derp: (messed up XPath selector)
+
 ## Version 0.1.6 (3/11/2016)
 
 * More case sensitive fixes.
