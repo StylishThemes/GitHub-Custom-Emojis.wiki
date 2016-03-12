@@ -1,5 +1,10 @@
 [[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.1.6 (3/11/2016)
+
+* More case sensitive fixes.
+* Improve XPath selector. Fixes [issue #1](https://github.com/StylishThemes/GitHub-Custom-Emojis/issues/1).
+
 ## Version 0.1.5 (3/7/2016)
 
 * Update regex with case-sensitive setting.
