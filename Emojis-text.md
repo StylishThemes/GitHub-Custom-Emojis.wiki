@@ -945,7 +945,6 @@ If you can't see all of the following emoticons, you might need to install a fon
 | &#127902; | Film Frames |
 | &#127991; | Label |
 | &#128377; | Joystick |
-| &#128239; | Postal Horn |
 | &#127897; | Studio Microphone |
 | &#127898; | Level Slider |
 | &#127899; | Control Knobs |
