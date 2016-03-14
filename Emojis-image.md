@@ -1,4 +1,4 @@
-[[Home]] | [[Install]] | Emojis | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
+[[Home]] | [[Install]] | Emojis-image | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
 
 Sections: [Custom](#custom) | [Tuzki Crazy Rabbit](#tuzki-crazy-rabbit) | [Onion Head](#onion-head)
 
@@ -9,7 +9,7 @@ This is a complete list of currently available custom emojis. For a list of the 
 Please see the [[permissions]] page for a specific artist's policy on reusing their emoticons.
 
 | Emoji | Name | Source | Labels | License |
-|-------|------|--------|--------|---------|
+|:-----:|------|--------|--------|---------|
 | ![alot_of_work](https://cloud.githubusercontent.com/assets/136959/13512243/15daeb60-e15f-11e5-9dfa-317127817765.gif) | `:_alot_of_work:` | [Alot of work Emoticon by phaethorn](http://phaethorn.deviantart.com/art/Alot-of-work-Emoticon-2383000) | alot work overwork overload busy | ? |
 | ![anti_social](https://cloud.githubusercontent.com/assets/136959/13512244/15df943a-e15f-11e5-86af-d5e0baa2cc57.gif) | `:_anti_social:` | [Anti-Social emoticon by phaethorn](http://phaethorn.deviantart.com/art/Anti-Social-emoticon-2044864) | anti social ignored emo mean | ? |
 | ![badger](https://cloud.githubusercontent.com/assets/136959/13512240/15d31412-e15f-11e5-8577-06cff0976977.gif) | `:_badger:` | [badgers](http://freeemoticonsandsmileys.com:10080/cartoon-animated-emoticons/) | animal badger dance | ? |
@@ -75,7 +75,7 @@ Please see the [[permissions]] page for a specific artist's policy on reusing th
 ## Tuzki Crazy Rabbit
 
 | Emoji | Name | Labels |
-|-------|------|--------|
+|:-----:|------|--------|
 | ![tuzki_bad_luck](https://cloud.githubusercontent.com/assets/136959/13203501/82b404b2-d87f-11e5-98c0-f4a415196e6e.gif) | `:_tuzki_bad_luck:` | tuzki crazy rabbit bad luck fail misery despair depressed sad cloud |
 | ![tuzki_ballerina](https://cloud.githubusercontent.com/assets/136959/13203507/b3300b0e-d87f-11e5-85f9-c30485717cf1.gif) | `:_tuzki_ballerina:` | tuzki crazy rabbit ballerina ballet dance dancing |
 | ![tuzki_blush](https://cloud.githubusercontent.com/assets/136959/13203511/d4628090-d87f-11e5-9067-bb1ac227c8a4.gif) | `:_tuzki_blush:` | tuzki crazy rabbit blush embarrassed |
@@ -143,7 +143,7 @@ Please see the [[permissions]] page for a specific artist's policy on reusing th
 ## Onion Head
 
 | Emoji | Name | Labels |
-|-------|------|--------|
+|:-----:|------|--------|
 | ![onion_head_accident](https://cloud.githubusercontent.com/assets/136959/13371070/eae86a34-dce2-11e5-8cc6-ed31aa6f7f6c.gif) | `:_onion_head_accident:` | onion head accident hospital cast |
 | ![onion_head_ackward](https://cloud.githubusercontent.com/assets/136959/13371072/eaea6604-dce2-11e5-8ef8-9e45d2f4c658.gif) | `:_onion_head_ackward:` | onion head ackward sweat |
 | ![onion_head_admire](https://cloud.githubusercontent.com/assets/136959/13371068/eae02072-dce2-11e5-8ac0-f638964efec6.gif) | `:_onion_head_admire:` | onion head admire hero stars envy infatuated smitten wow |

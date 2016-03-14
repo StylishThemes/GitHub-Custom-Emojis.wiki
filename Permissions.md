@@ -1,4 +1,4 @@
-[[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | Permissions | [[Change Log|Log]]
+[[Home]] | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | Permissions | [[Change Log|Log]]
 
 # Emoticon Authors Permissions
 

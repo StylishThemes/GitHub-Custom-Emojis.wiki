@@ -1,4 +1,12 @@
-[[Home]] | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
+[[Home]] | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
+
+## Version 0.2.0 (3/13/2016)
+
+* Reset autocomplete after refresh or restore.
+* Add support for text emojis:
+  * Insert text emojis using a `~` prefix.
+  * Add unicode emojis collection.
+  * Add custom text emojis collection.
 
 ## Version 0.1.8 (3/12/2016)
 

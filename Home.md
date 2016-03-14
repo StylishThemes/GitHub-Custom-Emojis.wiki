@@ -1,12 +1,30 @@
-Home | [[Install]] | [[Emojis]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
+Home | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
 
-Sections: [Inserting Emojis](#inserting-emojis) | [Settings](#settings) ([Insert as Image](#insert-as-image) | [Case Sensitive](#case-sensitive) | [Emoji Height](#emoji-height) | [Emoji Zoom](#emoji-zoom) | [Sources](#sources) | [Add (Remove) Source](#add-remove-source) | [Refresh Sources](#refresh-sources) | [Restore Defaults](#restore-defaults) | [Close Panel](#close-panel) | [Future Plans](#future-plans)
+Sections: [Inserting Emojis](#inserting-emojis) ( [Inline](#inline) | [From menu](#from-menu) ) | [Settings](#settings) ( [Insert as Image](#insert-as-image) | [Case Sensitive](#case-sensitive) | [Emoji Height](#emoji-height) | [Emoji Zoom](#emoji-zoom) | [Sources](#sources) | [Add (Remove) Source](#add-remove-source) | [Refresh Sources](#refresh-sources) | [Restore Defaults](#restore-defaults) | [Close Panel](#close-panel) ) | [Future Plans](#future-plans)
 
 # Inserting Emojis
 
-You can insert the emojis into the page using two methods:
+You can insert the emojis into the page using two methods: inline or from the collections menu
 
-## Method One
+## Inline
+
+### Text Emojis
+
+* Start typing `~` in the textarea
+
+  ![start typing](https://cloud.githubusercontent.com/assets/136959/13732283/1c30c08e-e94d-11e5-9cd0-94bfea349071.gif)
+
+  After entering the tilde (`~`), the GitHub Custom Emoji autocomplete will open.
+
+* Now enter key words, separated by commas and without spaces, that would be associated with the text emoji you want to add.
+
+    ```
+    ~simple,smile
+    ```
+
+* Because text emojis are usually very similar, a lot share the same key words. So, select the desired emoji from the dropdown by selecting it with a mouse or by pressing <kbd>Enter</kbd>.
+
+### Image Emojis
 
 * Start typing `:_` in the textarea
 
@@ -28,13 +46,13 @@ You can insert the emojis into the page using two methods:
 
   The autocomplete will quickly find the emoji you want.
 
-## Method Two
+## From Menu
 
 * Click on the Emoji icon ![emoji icon](https://cloud.githubusercontent.com/assets/136959/13446650/cc60ad6a-dfda-11e5-97bb-1314295ccda1.png) to open the "Emoji Collections" dropdown.
 
-* Select a collection, then scroll (mousewheel or arrow keys) through the list to find the emoji you want.
+* Select a collection, then scroll (mousewheel or arrow keys) through the list to find the emoji (text or image) you want.
 
-* Click or press <kbd>Enter</kbd> to add the emoji (use <kbd>Shift</kbd> + Click or <kbd>Enter</kbd> to insert an image HTML instead of the text).
+* Click or press <kbd>Enter</kbd> to add the emoji; for images you can also use <kbd>Shift</kbd> + Click or <kbd>Enter</kbd> to insert the image HTML instead of the text.
 
   ![open collections](https://cloud.githubusercontent.com/assets/136959/13446624/9456bb9e-dfda-11e5-9dba-0c9442765342.gif)
 

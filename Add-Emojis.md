@@ -1,10 +1,10 @@
-[[Home]] | [[Install]] | [[Emojis]] | Add Emojis | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
+[[Home]] | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | Add Emojis | [[Remove Emojis]] | [[Permissions]] | [[Change Log|Log]]
 
-Sections: [Research](#research) | [Contributing](#contributing) | [Adding A Custom Emoji](#adding-a-custom-emoji) | [Adding A Collection](#adding-a-collection)
+Sections: [Research](#research) | [Contributing](#contributing) | [Adding A Custom Emoji](#adding-a-custom-emoji) ([Text](#text-emoji) or [Image](#image-emoji)) | [Adding A Collection](#adding-a-collection) ([Text](#text-emoji-1) or [Image](#image-emoji-1)) | [Next Steps](#next-steps)
 
 # Research
 
-* **Before adding an emoji**, please research its origins as much as possible!
+* **Before adding an image emoji**, please research its origins as much as possible!
 * We respect all artists wishes on use of their work. So if they have restrictions that can not be met, it **will not** be included here!
 * If permission must be obtained before using an emoticon/emoji, please do so before submitting it here.
 * I understand that most artists don't have the time to answer every message, so please be patient; or [make your own](http://emotication.deviantart.com/blog/22547071/) and submit it!
@@ -17,7 +17,35 @@ Sections: [Research](#research) | [Contributing](#contributing) | [Adding A Cust
 
 # Adding A Custom Emoji
 
-To add an emoji to the existing "custom" collection, follow this pattern:
+## Text Emoji
+
+To add a text emoji to the existing "custom" collection, follow this pattern:
+
+```js
+{
+  "text": "^\u203f^",
+  "name": "simple smile"
+}
+```
+
+### Text
+
+* This is the text added when selecting an emoji.
+* Ideally, use an escape sequence for special characters:
+  * One option is to use [Google's Closure Compiler](http://closure-compiler.appspot.com/home).
+  * Enter the text to convert like this: `var t = "^‿^"`, then "Compile" it.
+  * Copy and use the resulting string: `var t = "^\u203f^"`.
+* **Do not include** the `~` prefix.
+
+### Name
+
+* This text is used when searching within the autocomplete popup; search using text separated by commas.
+* This text is also displayed while exploring the entire collection.
+* If you so desire, use case sensitive text; and set the case sensitive option.
+
+## Image Emoji
+
+To add an image emoji to the existing **"custom" collection**, follow this pattern:
 
 ```js
 {
@@ -30,7 +58,7 @@ To add an emoji to the existing "custom" collection, follow this pattern:
 }
 ```
 
-A collection of emojis uses the first entry to store metadata. So when adding an emoji to an existing non-"custom" collection, you can use the following pattern. Usually, emojis in a collection fall under the same license, so **only include a license** entry if needed:
+A collection of emojis uses the first entry to store metadata. So when adding an emoji to an existing *non-"custom" collection*, you can use the following pattern. Usually, emojis in a collection fall under the same license, so *only include a license* entry if needed:
 
 ```js
 {
@@ -78,6 +106,59 @@ A collection of emojis uses the first entry to store metadata. So when adding an
 
 # Adding A Collection
 
+## Text Emoji
+
+```js
+[{
+  "name": "Custom Text Emojis",
+  "type": "text",
+  "source": "https://ascii.li/emoticons/happy",
+  "details": "Happy Text Emoticons",
+  "previewSize": "1em"
+},{
+  "text": "^\u203f^",
+  "name": "simple smile"
+}]
+```
+
+### First Entry
+
+#### Name
+
+* Name to be listed in the Emoji collection popup.
+* Spaces are allowed.
+
+#### Type
+
+* Required option needed to differeniate text from image emojis.
+
+#### Source
+
+* Optional entry to show the source of the text emoji collection.
+
+#### Details
+
+* Optional information related to the source of the text emoji.
+
+#### Preview Size
+
+* This preview size value is used in the collection popup list.
+* The reason it is needed is because unicode text needs to be larger to make it easy to see, whereas the custom text emojis don't really need to be enlarged.
+
+### Emoji Entry
+
+#### Text
+
+* Emoji text to be added to the textarea when a emoji is selected.
+
+#### Name
+
+* Emoji name or key words used to find a specific emoji.
+* The name does not have to be unique, but realize that currently, only 5 results will be shown in the autocomplete popup, so your emoji may not show up.
+* Spaces are allowed.
+
+## Image Emoji
+
 A collection should always have the first entry that describes the collection followed by emoji entries. Extra entries are allowed and usually ignored by the script.
 
 ```js
@@ -93,19 +174,19 @@ A collection should always have the first entry that describes the collection fo
 }]
 ```
 
-## First Entry
+### First Entry
 
-### Name
+#### Name
 
 * Name to be listed in the Emoji collection popup.
 * Spaces are allowed.
 
-### Source
+#### Source
 
 * List the source URL of the emoji collection. Please try to locate the original source, if possible.
 * This entry is required in case the original author contacts us and requests we remove the emojis.
 
-### Copyright & License
+#### Copyright & License
 
 * Copyrights are automatically applied to the artist's work, so if possible or found, please include the copyright.
 * The same goes with the license. If found, please include it.
@@ -116,21 +197,21 @@ A collection should always have the first entry that describes the collection fo
 * If the art does have a limitation not allowing the image to be included, do not include it in the collection!
 * I am not a lawyer, so don't sue me bro!
 
-## Emoji Entries
+### Emoji Entries
 
-### URL
+#### URL
 
 * Content loaded on to GitHub pages must adhere to GitHub's [Content Security policy](https://github.com/blog/1477-content-security-policy). Due to this limitation, all URLs used by this script *must* point to the GitHub cloud.
 * To upload an image to GitHub's cloud, open any GitHub repository issue, or wiki page. Then drag and drop the emoji in the textarea. Once the upload has completed, it will be replaced by markdown pointing to the image.
 * Copy the URL into the custom entry.
 * For other methods, please review the details of the [GitHub Dark image](https://github.com/StylishThemes/GitHub-Dark/wiki/Image) page.
 
-### Labels
+#### Labels
 
 * Include the emoji name as well as descriptive words for the emoji image.
 * These labels can be used while searching for emojis - see the inserting emojis [method one](Home/#method-one) section (third item) on the [[home]] page for more details.
 
-### Name
+#### Name
 
 * Give the emoji a unique name, if the name is not unique, the first named emoji from the loaded sources will be used instead.
 * To not include spaces. The autocomplete script will not find the emoji!
