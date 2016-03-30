@@ -1588,6 +1588,10 @@ If you can't see all of the following emoticons, you might need to install a fon
 
 ## Custom
 
+So far, only the "Happy Text Emoticons" have been included from https://ascii.li/emoticons/happy
+
+More will be added, when I get some time, and motivation!
+
 | Emoji | Name/Key words |
 |:-----:|------|
 | ^&#x203f;^ | simple smile |
