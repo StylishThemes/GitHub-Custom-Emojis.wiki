@@ -1,5 +1,20 @@
 [[Home]] | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.2.3 (3/31/2016)
+
+* Settings panel: fix input padding.
+
+## Version 0.2.2 (3/30/2016)
+
+* Core: update mutation observer & remove preview observer
+* Readme: update wiki links to each collection.
+
+## Version 0.2.1 (3/17/2016)
+
+* Readme: bunch o'updates.
+* Remove duplicate unicode text emoji.
+* Update news feed & fix code format.
+
 ## Version 0.2.0 (3/13/2016)
 
 * Reset autocomplete after refresh or restore.
