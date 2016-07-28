@@ -1,5 +1,9 @@
 [[Home]] | [[Install]] | [[Emojis-image]] | [[Emojis-text]] | [[Add Emojis]] | [[Remove Emojis]] | [[Permissions]] | Change Log
 
+## Version 0.2.5 (7/28/2016)
+
+* Update At.js version & tweak css.
+
 ## Version 0.2.4 (4/11/2016)
 
 * Add @connect setting ([ref](https://greasyfork.org/en/forum/discussion/7853/devs-tampermonkeys-upcoming-support-of-connect-may-break-scripts-with-gm-xmlhttprequest#latest)).
